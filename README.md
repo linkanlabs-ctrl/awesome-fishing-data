@@ -75,6 +75,11 @@ Contributions welcome — see [Contributing](#contributing).
   that state's licence and regulations.
 - [EU Fishing Rules (TACs and Quotas)](https://oceans-and-fisheries.ec.europa.eu/fisheries/rules/fishing-rules_en) —
   European Commission rules on catch limits and management measures.
+- [Mapa de Pesca — Andalusia freshwater fishing sites](https://mapadepesca.es/datos-abiertos) —
+  CSV of the freshwater fishing sites (reservoirs, rivers, canals) in Andalusia, Spain,
+  with coordinates, reservoir capacity from Spain's MITECO hydrological bulletin and
+  whether each water is in the officially delimited area for invasive black bass
+  (BOJA regulations). CC BY 4.0.
 
 ## Ocean & Weather Conditions
 
